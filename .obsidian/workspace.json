@@ -1,0 +1,184 @@
+{
+  "main": {
+    "id": "263344e2af2696fc",
+    "type": "split",
+    "children": [
+      {
+        "id": "7dc38c24781d8c37",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8f4706705ca48c38",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "python与面向对象编程/python语法.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "python语法"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4cc11f33134edc3c",
+    "type": "split",
+    "children": [
+      {
+        "id": "31f8cd222ee7f65b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "84ca93bababf5ccf",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "40e8c6f204d8c662",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "3f58ea1af919e12a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "right": {
+    "id": "0afa4983f2658fe6",
+    "type": "split",
+    "children": [
+      {
+        "id": "0ae74ae36f0120f2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0f075e4abcdaf0e1",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "python与面向对象编程/python语法.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "python语法 的反向链接列表"
+            }
+          },
+          {
+            "id": "af0278216b6ff979",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "python与面向对象编程/python语法.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "python语法 的出链列表"
+            }
+          },
+          {
+            "id": "abbbc5aec37bf43c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "2cb0380796829e0d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "python与面向对象编程/python语法.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "python语法 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false
+    }
+  },
+  "active": "8f4706705ca48c38",
+  "lastOpenFiles": [
+    "Pasted image 20250602134048.png",
+    "Pasted image 20250602104408.png",
+    "Pasted image 20250602104349.png",
+    "Pasted image 20250602104338.png",
+    "Pasted image 20250602104327.png",
+    "Pasted image 20250602104317.png",
+    "Pasted image 20250602104306.png",
+    "Pasted image 20250602104240.png",
+    "Pasted image 20250602104221.png"
+  ]
+}
