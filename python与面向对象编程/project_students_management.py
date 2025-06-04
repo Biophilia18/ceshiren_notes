@@ -14,8 +14,11 @@ def menu():
     print("* 8. 退出系统                 *")
     print("*****************************")
 
-    option = int(input("输入编号以选择操作功能："))
-    return option
+    while True:
+        option = input("输入编号以选择操作功能：")
+        if option.isdigit() and 1 <= int(option) <= 8:
+            return int(option)
+        print("输入无效，请输入1-8的数字选择对应功能")
 
 
 def get_id():
@@ -29,20 +32,22 @@ def get_name():
 
 
 def get_age():
-    age = input("请输入年龄：")
-    if age.isdigit() and int(age) in range(1, 100):
-        return int(age)
-    else:
-        print("输入无效，请输入数字")
+    while True:
+        age = input("请输入年龄：")
+        if age.isdigit() and 1 <= int(age) <= 100:
+            return int(age)
+        print("输入无效，请重新输入")
 
 
 def get_gender():
-    gender = input("请输入性别，'male' or 'female'")
-    return gender
+    gender = input("请输入性别，（男/女）：")
+    if gender in ['男', '女']:
+        return gender
+    print("性别输入无效，请输入“男”或“女”")
 
 
 def add_student(s_id, name, age, gender):
-    print(f"学号：{s_id}，姓名：{name}，年龄：{age}")
+    # print(f"学号：{s_id}，姓名：{name}，年龄：{age}")
     for s in students:
         if s["s_id"] == s_id:
             print("学号已存在，添加失败")
@@ -62,9 +67,9 @@ def modify_student_by_id(s_id):
             s["gender"] = get_gender()
             print("修改成功")
             return "修改成功"
-        else:
-            print(f"未查询到学号为{s_id}的学生信息")
-            return "修改失败"
+
+    print(f"未查询到学号为{s_id}的学生信息")
+    return "修改失败"
 
 
 def delete_student_by_id(s_id):
@@ -73,9 +78,8 @@ def delete_student_by_id(s_id):
             students.remove(s)
             print("删除成功")
             return "删除成功"
-        else:
-            print(f"未查询到学号为{s_id}的学生信息")
-            return "删除失败"
+    print(f"未查询到学号为{s_id}的学生信息")
+    return "删除失败"
 
 
 def delete_student_by_name(name):
@@ -101,9 +105,9 @@ def query_student_by_id(s_id):
             print(f"学号{s_id}学生信息如下:")
             print(f"学号：{s_id}，姓名：{s['name']}，年龄：{s['age']}")
             return "查询成功"
-        else:
-            print(f"学号{s_id}学生不存在")
-            return "查询失败"
+
+    print(f"学号{s_id}学生不存在")
+    return "查询失败"
 
 
 def query_student_by_name(name):
@@ -122,38 +126,37 @@ def query_student_by_name(name):
 
 
 def show_all_infos():
-    print("所有学生信息如下：")
+    if not students:
+        print("暂无学生信息")
+        return
+    print(f"共有{len(students)}名学生，所有学生信息如下：")
+
     for s in students:
-        print(f"学号：{s['s_id']}，姓名：{s['name']}，年龄：{s['age']}")
+        print(f"学号：{s['s_id']}，姓名：{s['name']}，年龄：{s['age']},性别：{s['gender']}")
 
 
 def student_manager():
     while True:
         opt = menu()
 
-        if opt and opt in range(1, 9):
-            # print(f"范围内1-8,实际输入：{opt}")
-            match opt:
-                case 1:
-                    add_student(get_id(), get_name(), get_age(), get_gender())
-                case 2:
-                    modify_student_by_id(get_id())
-                case 3:
-                    delete_student_by_id(get_id())
-                case 4:
-                    delete_student_by_name(get_name())
-                case 5:
-                    query_student_by_id(get_id())
-                case 6:
-                    query_student_by_name(get_name())
-                case 7:
-                    show_all_infos()
-                case 8:
-                    print("感谢使用学生系统，再见！")
-                    break
-
-        else:
-            print("无效输入，请按序号合法输入选择功能")
+        if opt == 1:
+            add_student(get_id(), get_name(), get_age(), get_gender())
+        elif opt == 2:
+            modify_student_by_id(get_id())
+        elif opt == 3:
+            delete_student_by_id(get_id())
+        elif opt == 4:
+            delete_student_by_name(get_name())
+        elif opt == 5:
+            query_student_by_id(get_id())
+        elif opt == 6:
+            query_student_by_name(get_name())
+        elif opt == 7:
+            show_all_infos()
+        elif opt == 8:
+            print("感谢使用学生系统，再见！")
+            break
+        input("\n按回车键继续")
 
 
 if __name__ == '__main__':
