@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","0","test_modify_book_by_id","testcases","Fri Jun 06 13:28:04 CST 2025","passed","Fri Jun 06 13:28:04 CST 2025","TestLibraryManagement","test_library_management","",""
+"","0","test_add_book","testcases","Fri Jun 06 13:28:04 CST 2025","passed","Fri Jun 06 13:28:04 CST 2025","TestLibraryManagement","test_library_management","",""
+"","0","test_query_book_by_name","testcases","Fri Jun 06 13:28:04 CST 2025","passed","Fri Jun 06 13:28:04 CST 2025","TestLibraryManagement","test_library_management","",""
+"","0","test_delete_book_by_id","testcases","Fri Jun 06 13:28:04 CST 2025","passed","Fri Jun 06 13:28:04 CST 2025","TestLibraryManagement","test_library_management","",""
+"","0","test_query_book_by_id","testcases","Fri Jun 06 13:28:04 CST 2025","passed","Fri Jun 06 13:28:04 CST 2025","TestLibraryManagement","test_library_management","",""
+"","0","test_delete_book_by_name","testcases","Fri Jun 06 13:28:04 CST 2025","passed","Fri Jun 06 13:28:04 CST 2025","TestLibraryManagement","test_library_management","",""

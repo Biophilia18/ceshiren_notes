@@ -73,34 +73,34 @@ class BookManagement:
     def __get_summary(self):
         return input("请输入图书简介：").strip()
 
-    def add_book(self):
-        bid = self.__get_bid()
+    def add_book(self, bid, name, price, summary):
+        # bid = self.__get_bid()
         for book in self.books:
             if book.bid == bid:
                 print("图书编号已存在，添加失败")
                 return "添加失败"
-        name = self.__get_name()
-        price = self.__get_price()
-        summary = self.__get_summary()
+        # name = self.__get_name()
+        # price = self.__get_price()
+        # summary = self.__get_summary()
 
         new_book = Book(bid, name, price, summary)
         self.books.append(new_book)
         print(f"图书《{name}》-编号为{bid}添加成功！")
         return "添加成功"
 
-    def modify_book_by_id(self):
-        bid = self.__get_bid()
+    def modify_book_by_id(self, bid, new_name, new_price, new_sum):
+        # bid = self.__get_bid()
 
         for book in self.books:
             if book.bid == bid:
                 print(f"找到图书：{book.name}-{book.bid}")
 
-                new_name = input(f"请输入新书名（当前-> {book.name}）").strip()
+                # new_name = input(f"请输入新书名（当前-> {book.name}）").strip()
                 if new_name:
                     book.name = new_name
 
                 while True:
-                    new_price = input(f"请输入新价格（当前-> {book.price} ").strip()
+                    # new_price = input(f"请输入新价格（当前-> {book.price} ").strip()
                     if not new_price:
                         break
                     if new_price.isdigit() and int(new_price) > 0:
@@ -108,7 +108,7 @@ class BookManagement:
                         break
                     print("价格必须是大于0的正整数")
 
-                new_sum = input(f"请输入新简介（当前-> {book.summary} ").strip()
+                # new_sum = input(f"请输入新简介（当前-> {book.summary} ").strip()
                 if new_sum:
                     book.summary = new_sum
                 print("修改图书信息成功")
@@ -116,37 +116,37 @@ class BookManagement:
         print(f"未找到编号为{bid}的图书")
         return "修改失败"
 
-    def delete_book_by_id(self):
-        bid = self.__get_bid()
+    def delete_book_by_id(self,bid):
+
         for book in self.books:
             if book.bid == bid:
-                confirm = input(f"确认删除图书：《{book.name}》--{book.bid}吗? (y/n)")
-                if confirm == 'y':
-                    self.books.remove(book)
-                    print("删除成功")
-                    return "删除成功"
-                print("取消删除")
-                return "删除失败"
+                # confirm = input(f"确认删除图书：《{book.name}》--{book.bid}吗? (y/n)")
+                # if confirm == 'y':
+                self.books.remove(book)
+                print("删除成功")
+                return "删除成功"
+                # print("取消删除")
+                # return "删除失败"
         print(f"未找到编号为{bid}的图书")
         return "删除失败"
 
-    def delete_book_by_name(self):
-        name = self.__get_name()
+    def delete_book_by_name(self, name):
+        # name = self.__get_name()
         deleted = False
         for i in range(len(self.books) - 1, -1, -1):
             if self.books[i].name == name:
-                confirm = input(f"确认删除图书：《{self.books[i].name}》-- {self.books[i].bid}吗? (y/n)")
-                if confirm == 'y':
-                    del self.books[i]
-                    deleted = True
+                # confirm = input(f"确认删除图书：《{self.books[i].name}》-- {self.books[i].bid}吗? (y/n)")
+                # if confirm == 'y':
+                del self.books[i]
+                deleted = True
         if deleted:
             print(f"已删除名为《{name}》的所有图书")
             return "删除成功"
         print(f"未找到名为《{name}》的图书")
         return "删除失败"
 
-    def query_book_by_id(self):
-        bid = self.__get_bid()
+    def query_book_by_id(self, bid):
+        # bid = self.__get_bid()
         for book in self.books:
             if book.bid == bid:
                 print(f"图书信息：{book}")
@@ -154,8 +154,8 @@ class BookManagement:
         print(f"未找到编号为{bid}的图书")
         return "查询失败"
 
-    def query_book_by_name(self):
-        name = self.__get_name()
+    def query_book_by_name(self, name):
+        # name = self.__get_name()
         for book in self.books:
             if book.name == name:
                 print(f"图书信息：\n{book}")
