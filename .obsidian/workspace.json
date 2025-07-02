@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "python与面向对象编程/python语法.md",
+                "file": "notes/python与面向对象编程.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "python语法"
+              "title": "python与面向对象编程"
             }
           }
         ]
@@ -78,8 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "0afa4983f2658fe6",
@@ -166,30 +165,34 @@
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
-      "command-palette:打开命令面板": false
+      "command-palette:打开命令面板": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
   "active": "8f4706705ca48c38",
   "lastOpenFiles": [
-    "pycharm_project/single_files",
-    "pycharm_project/新建 文本文档.txt",
-    "pycharm_project/venv/Lib/site-packages/pkg_resources/_vendor/packaging/__pycache__/markers.cpython-310.pyc",
-    "pycharm_project/venv/Lib/site-packages/pkg_resources/_vendor/__pycache__/pyparsing.cpython-310.pyc",
-    "pycharm_project/venv/Lib/site-packages/pkg_resources/_vendor/packaging/__pycache__/requirements.cpython-310.pyc",
-    "pycharm_project/venv/Lib/site-packages/pkg_resources/_vendor/packaging/__pycache__/_musllinux.cpython-310.pyc",
-    "pycharm_project/venv/Lib/site-packages/pkg_resources/_vendor/packaging/__pycache__/_manylinux.cpython-310.pyc",
-    "pycharm_project/venv/Lib/site-packages/pkg_resources/_vendor/packaging/__pycache__/tags.cpython-310.pyc",
-    "pycharm_project/venv/Lib/site-packages/pkg_resources/_vendor/packaging/__pycache__/utils.cpython-310.pyc",
-    "pycharm_project/venv/Lib/site-packages/pkg_resources/_vendor/packaging/__pycache__/specifiers.cpython-310.pyc",
-    "pycharm_project/venv/Lib/site-packages/pkg_resources/_vendor/packaging/__pycache__/__init__.cpython-310.pyc",
+    "pycharm_project/single_files/flask_chapter.py~",
+    "pycharm_project/venv/Lib/site-packages/flask-3.1.1.dist-info/licenses/LICENSE.txt",
+    "pycharm_project/venv/Lib/site-packages/flask-3.1.1.dist-info/WHEEL",
+    "pycharm_project/venv/Lib/site-packages/flask-3.1.1.dist-info/REQUESTED",
+    "pycharm_project/venv/Lib/site-packages/flask-3.1.1.dist-info/RECORD",
+    "pycharm_project/venv/Lib/site-packages/flask-3.1.1.dist-info/METADATA",
+    "pycharm_project/venv/Lib/site-packages/flask-3.1.1.dist-info/licenses",
+    "pycharm_project/venv/Lib/site-packages/flask-3.1.1.dist-info/INSTALLER",
+    "pycharm_project/venv/Lib/site-packages/flask-3.1.1.dist-info/entry_points.txt",
+    "pycharm_project/venv/Lib/site-packages/flask-3.1.1.dist-info",
+    "pycharm_project/venv/Scripts/flask.exe",
+    "pycharm_project/venv/Lib/site-packages/flask/sansio/README.md",
+    "pycharm_project/venv/Lib/site-packages/werkzeug/debug/shared/more.png",
+    "pycharm_project/venv/Lib/site-packages/werkzeug/debug/shared/less.png",
+    "pycharm_project/venv/Lib/site-packages/werkzeug/debug/shared/ICON_LICENSE.md",
+    "pycharm_project/venv/Lib/site-packages/werkzeug/debug/shared/console.png",
     "Pasted image 20250602134048.png",
     "Pasted image 20250602104408.png",
     "Pasted image 20250602104349.png",
     "Pasted image 20250602104338.png",
     "Pasted image 20250602104327.png",
     "Pasted image 20250602104317.png",
-    "Pasted image 20250602104306.png",
-    "Pasted image 20250602104240.png",
-    "Pasted image 20250602104221.png"
+    "Pasted image 20250602104306.png"
   ]
 }
