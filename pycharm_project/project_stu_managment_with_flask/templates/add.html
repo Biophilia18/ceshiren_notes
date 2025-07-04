@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>添加学生</h2>
+<form action="/add" method="post">
+    <label for="name">姓名</label>
+    <input type="text" id="name" name="name" placeholder="请输入学生姓名" required>
+    <label for="age">年龄</label>
+    <input type="text" id="age" name="age" placeholder="请输入学生年龄" required>
+    <label for="gender">性别</label>
+    <input type="text" id="gender" name="gender" placeholder="请输入学生性别" required>
+    <label for="GPA">绩点</label>
+    <input type="text" id="GPA" name="GPA" placeholder="请输入学生绩点" required>
+    <input type="reset" value="清空">
+    <input type="submit" value="提交">
+</form>
+{% endblock %}

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>欢迎来到学生管理系统首页~</h2>
+<!--用表格展示获取到的数据-->
+<table>
+    <thead>
+        <tr>
+            <th>学号</th>
+            <th>姓名</th>
+            <th>年龄</th>
+            <th>性别</th>
+            <th>绩点</th>
+            <th>操作</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for stu in students %}
+        <tr>
+            <td>{{ stu.sid }}</td>
+            <td>{{ stu.name }}</td>
+            <td>{{ stu.age }}</td>
+            <td>{{ stu.gender }}</td>
+            <td>{{ stu.GPA }}</td>
+            <td>
+                <a href="">修改</a> | <a href="">删除</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
