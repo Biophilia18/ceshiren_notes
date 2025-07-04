@@ -23,7 +23,7 @@
             <td>{{ stu.gender }}</td>
             <td>{{ stu.GPA }}</td>
             <td>
-                <a href="">修改</a> | <a href="">删除</a>
+                <a href="/modify/{{ stu.sid }}">修改</a> | <a href="/delete/{{ stu.sid }}">删除</a>
             </td>
         </tr>
         {% endfor %}

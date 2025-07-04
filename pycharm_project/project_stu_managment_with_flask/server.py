@@ -5,7 +5,7 @@
 @Date    : 2025/7/3 11:35
 @Description : 
 """
-from flask import Flask, render_template, request, redirect
+from flask import Flask, render_template, request, redirect, url_for
 from pymysql import Connect
 
 # 创建flask实例
@@ -50,7 +50,7 @@ def add():
         age = stu_info.get("age")
         gender = stu_info.get("gender")
         GPA = stu_info.get("GPA")
-        print(stu_info,"----",name,age,gender,GPA)
+        print(stu_info, "----", name, age, gender, GPA)
         # 创建数据库游标并执行操作
         cursor = db_connect.cursor()
         sql_str = "INSERT INTO student_leolee (name, age, gender, GPA) VALUES(%s, %s, %s, %s)"
@@ -73,11 +73,51 @@ def add():
         return "请求方式错误"
 
 
+# 修改-页面接口,修改数据
+@app.route("/modify/<sid>", methods=["GET", "POST"])
+def modify(sid):
+    if request.method == "GET":
+        cursor = db_connect.cursor()
+        sql_str = f"select * from student_leolee where sid = {sid};"
+        cursor.execute(sql_str)
+        ret = cursor.fetchone()
+        student_data = {
+            "sid": ret[0],
+            "name": ret[1],
+            "age": ret[2],
+            "gender": ret[3],
+            "GPA": ret[4]
+        }
+        cursor.close()
+        return render_template("modify.html", student=student_data)
+    elif request.method == "POST":
+        stu_info = request.form
+        name = stu_info.get("name")
+        age = stu_info.get("age")
+        gender = stu_info.get("gender")
+        GPA = stu_info.get("GPA")
+        cursor = db_connect.cursor()
+        """
+        f"select * from student_leolee where sid = {sid};"形如这样直接拼接变量风险较大，容易引起SQL注入
+        所以使用参数化查询
+        """
+        sql_str = """update student_leolee set name=%s, age=%s, gender=%s, GPA=%s where sid=%s;"""
+        cursor.execute(sql_str, [name, age, gender, GPA, sid])
+        db_connect.commit()
+        cursor.close()
+        return redirect("/")
+    else:
+        return "请求方法错误"
 
-# 修改-页面接口
-@app.route("/modify")
-def modify():
-    return render_template("modify.html")
+
+@app.route("/delete/<sid>")
+def delete(sid):
+    cursor = db_connect.cursor()
+    sql_str = f"delete from student_leolee where sid={sid};"
+    cursor.execute(sql_str)
+    db_connect.commit()
+    cursor.close()
+    return redirect(url_for("index"))
 
 
 if __name__ == '__main__':
