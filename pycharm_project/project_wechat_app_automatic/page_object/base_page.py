@@ -136,17 +136,18 @@ class BasePage:
         logger.info(f"滑动起始坐标为：{start_x},{start_y}.结束坐标为：{end_x},{end_y}")
         self.driver.swipe(start_x, start_y, end_x, end_y, 2000)
 
-    def swipe_find(self, text, max=5):
+    def swipe_find(self, by, value, max=5):
         """
-        滑动查找
-        :param text: 查找元素的的文本表达式
-        :param max:重试次数
+        滑动查找元素
+        :param by: 定位方式
+        :param value:  元素定位表达式
+        :param max: 最大尝试次数
         :return:
         """
         self.driver.implicitly_wait(1)
         for n in range(max):
             try:
-                ele = self.find_ele(AppiumBy.XPATH, f"//*[@text='{text}']")
+                ele = self.find_ele(by,value)
                 logger.info(f"找到元素{ele}")
                 self.driver.implicitly_wait(15)
                 return ele
@@ -155,7 +156,7 @@ class BasePage:
                 logger.info(f"滑动第{n + 1}次")
                 self.swipe_window()
         self.driver.implicitly_wait(15)
-        raise NoSuchElementException(f"滑动{max}次后，未找到元素{text}")
+        raise NoSuchElementException(f"滑动{max}次后，未找到元素：{by},{value}")
 
     def get_toast_tips(self):
         """获取toast弹窗文本"""

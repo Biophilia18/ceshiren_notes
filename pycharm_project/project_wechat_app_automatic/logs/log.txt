@@ -145,3 +145,650 @@
 [2025-07-15 15:04:10] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@class='android.widget.Toast'] 
 [2025-07-15 15:04:10] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@class='android.widget.Toast'] 
 [2025-07-15 15:04:11] [INFO] [base_page.py]/[line: 164]/[get_toast_tips] 获取到的文本是：添加成功 
+[2025-07-15 18:17:07] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 18:19:22] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 18:23:37] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 18:24:05] [INFO] [test_wework_flow.py]/[line: 116]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 18:24:07] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 18:24:07] [INFO] [test_wework_flow.py]/[line: 127]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:24:22] [WARNING] [test_wework_flow.py]/[line: 140]/[extract_current_page_all_member] 索引0的成员信息不完整，已跳过 
+[2025-07-15 18:24:22] [INFO] [test_wework_flow.py]/[line: 127]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:24:37] [WARNING] [test_wework_flow.py]/[line: 140]/[extract_current_page_all_member] 索引1的成员信息不完整，已跳过 
+[2025-07-15 18:24:37] [INFO] [test_wework_flow.py]/[line: 127]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:24:52] [WARNING] [test_wework_flow.py]/[line: 140]/[extract_current_page_all_member] 索引2的成员信息不完整，已跳过 
+[2025-07-15 18:24:52] [INFO] [test_wework_flow.py]/[line: 127]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:25:07] [WARNING] [test_wework_flow.py]/[line: 140]/[extract_current_page_all_member] 索引3的成员信息不完整，已跳过 
+[2025-07-15 18:25:07] [INFO] [test_wework_flow.py]/[line: 127]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:51:48] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 18:52:18] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 18:52:47] [INFO] [test_wework_flow.py]/[line: 156]/[get_all_member_list] 开始获取所有成员列表 
+[2025-07-15 18:52:47] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 18:52:47] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 18:52:48] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 18:52:48] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 18:52:48] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:48] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:48] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:48] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:49] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:49] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:49] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:49] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:49] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:49] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:49] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:49] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:49] [INFO] [test_wework_flow.py]/[line: 152]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 18:52:49] [INFO] [test_wework_flow.py]/[line: 166]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 18:52:51] [INFO] [test_wework_flow.py]/[line: 191]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 18:52:52] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 18:52:52] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 18:52:52] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 18:52:52] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 18:52:52] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:53] [INFO] [test_wework_flow.py]/[line: 152]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 18:52:53] [INFO] [test_wework_flow.py]/[line: 166]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 18:52:54] [INFO] [test_wework_flow.py]/[line: 191]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 152]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 18:52:56] [INFO] [test_wework_flow.py]/[line: 166]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 18:52:58] [INFO] [test_wework_flow.py]/[line: 191]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 18:52:59] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 18:52:59] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 18:52:59] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 18:52:59] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 18:52:59] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:59] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:59] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:59] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:52:59] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:00] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:00] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:00] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:00] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:00] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:00] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:00] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:01] [INFO] [test_wework_flow.py]/[line: 152]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 18:53:01] [INFO] [test_wework_flow.py]/[line: 166]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 18:53:02] [INFO] [test_wework_flow.py]/[line: 191]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 18:53:03] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 18:53:03] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 18:53:03] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 152]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 18:53:04] [INFO] [test_wework_flow.py]/[line: 166]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 18:53:05] [INFO] [test_wework_flow.py]/[line: 191]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 152]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 18:53:07] [INFO] [test_wework_flow.py]/[line: 166]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 18:53:08] [INFO] [test_wework_flow.py]/[line: 191]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 152]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 18:53:10] [INFO] [test_wework_flow.py]/[line: 166]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 18:53:11] [INFO] [test_wework_flow.py]/[line: 191]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 152]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 18:53:13] [INFO] [test_wework_flow.py]/[line: 166]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 18:53:14] [INFO] [test_wework_flow.py]/[line: 191]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 152]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 18:53:16] [INFO] [test_wework_flow.py]/[line: 166]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 18:53:18] [INFO] [test_wework_flow.py]/[line: 191]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 18:53:19] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 18:53:19] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 18:53:19] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 18:53:19] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 18:53:19] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:19] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:19] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:19] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:19] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:19] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 18:53:20] [INFO] [test_wework_flow.py]/[line: 152]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 18:53:20] [INFO] [test_wework_flow.py]/[line: 166]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 18:53:21] [INFO] [test_wework_flow.py]/[line: 191]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 18:53:23] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 18:53:23] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 18:53:23] [ERROR] [test_wework_flow.py]/[line: 151]/[extract_current_page_all_member] 提取成员失败：Message: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+    at UIA2Proxy.command (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\@appium\base-driver\lib\jsonwp-proxy\proxy.js:359:13)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at AndroidUiautomator2Driver.doFindElementOrEls (C:\Users\admin1\.appium\node_modules\appium-uiautomator2-driver\lib\commands\find.js:40:5)
+    at doFind (C:\Users\admin1\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-android-driver\lib\commands\find.ts:47:17)
+    at wrappedCondFn (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\@appium\base-driver\lib\basedriver\commands\timeout.ts:141:14)
+    at spin (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\asyncbox\lib\asyncbox.js:219:20)
+    at waitForCondition (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\asyncbox\lib\asyncbox.js:236:10)
+    at AndroidUiautomator2Driver.implicitWaitForCondition (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\@appium\base-driver\lib\basedriver\commands\timeout.ts:143:12)
+    at AndroidUiautomator2Driver.findElOrEls (C:\Users\admin1\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-android-driver\lib\commands\find.ts:70:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\@appium\base-driver\lib\basedriver\commands\find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\@appium\base-driver\lib\basedriver\commands\find.ts:75:12) 
+[2025-07-15 18:53:23] [INFO] [test_wework_flow.py]/[line: 152]/[extract_current_page_all_member] 当前页提取到0个成员 
+[2025-07-15 18:53:23] [INFO] [test_wework_flow.py]/[line: 168]/[get_all_member_list] 当前页未发现成员 
+[2025-07-15 18:53:23] [ERROR] [test_wework_flow.py]/[line: 193]/[scrow_for_recycleview] 滚动失败：Message: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+Stacktrace:
+UnknownError: An unknown server-side error occurred while processing the command. Original error: 'POST /element' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+    at UIA2Proxy.command (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\@appium\base-driver\lib\jsonwp-proxy\proxy.js:359:13)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at AndroidUiautomator2Driver.doFindElementOrEls (C:\Users\admin1\.appium\node_modules\appium-uiautomator2-driver\lib\commands\find.js:40:5)
+    at doFind (C:\Users\admin1\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-android-driver\lib\commands\find.ts:47:17)
+    at wrappedCondFn (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\@appium\base-driver\lib\basedriver\commands\timeout.ts:141:14)
+    at spin (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\asyncbox\lib\asyncbox.js:219:20)
+    at waitForCondition (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\asyncbox\lib\asyncbox.js:236:10)
+    at AndroidUiautomator2Driver.implicitWaitForCondition (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\@appium\base-driver\lib\basedriver\commands\timeout.ts:143:12)
+    at AndroidUiautomator2Driver.findElOrEls (C:\Users\admin1\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-android-driver\lib\commands\find.ts:70:5)
+    at AndroidUiautomator2Driver.findElOrElsWithProcessing (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\@appium\base-driver\lib\basedriver\commands\find.ts:60:12)
+    at AndroidUiautomator2Driver.findElement (E:\SoftWares\Nodejs\node_global\node_modules\appium\node_modules\@appium\base-driver\lib\basedriver\commands\find.ts:75:12) 
+[2025-07-15 19:01:44] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 19:02:15] [INFO] [test_wework_flow.py]/[line: 157]/[get_all_member_list] 开始获取所有成员列表 
+[2025-07-15 19:02:15] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:02:15] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:02:16] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:02:16] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:02:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:17] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:17] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:17] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:18] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:18] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:19] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:19] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:19] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:21] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:02:21] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:02:22] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:02:24] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:02:24] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:02:24] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:02:24] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:02:24] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:24] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:25] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:25] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:26] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:26] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:26] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:27] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:27] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:27] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:28] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:28] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:28] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:02:28] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:02:30] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:02:31] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:02:31] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:02:31] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:02:31] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:02:31] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:32] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:32] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:33] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:33] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:33] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:34] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:34] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:34] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:35] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:35] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:35] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:36] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:02:36] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:02:37] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:02:39] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:02:39] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:02:39] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:02:39] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:02:39] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:39] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:39] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:40] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:40] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:40] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:41] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:41] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:41] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:42] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:42] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:42] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:43] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:02:43] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:02:44] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:02:45] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:02:45] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:02:45] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:02:46] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:02:46] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:46] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:46] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:46] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:47] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:47] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:47] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:48] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:48] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:48] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:49] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:49] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:49] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:02:49] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:02:51] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:02:52] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:02:52] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:02:52] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:02:52] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:02:52] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:52] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:54] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:54] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:55] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:55] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:55] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:56] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:02:56] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:02:57] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:02:59] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:02:59] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:02:59] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:02:59] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:02:59] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:02:59] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:00] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:00] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:01] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:01] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:01] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:02] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:02] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:02] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:03] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:03] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:03] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:03:03] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:03:04] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:03:06] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:03:06] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:03:06] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:03:06] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:03:06] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:06] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:07] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:08] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:08] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:08] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:09] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:09] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:09] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:10] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:10] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:03:10] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:03:11] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:03:13] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:03:13] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:03:13] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:03:13] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:03:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:14] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:14] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:14] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:15] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:15] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:15] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:17] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:03:17] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:03:18] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:03:19] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:03:19] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:03:19] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:03:19] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:03:19] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:21] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:21] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:21] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:21] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:22] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:22] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:22] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:23] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:23] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:03:23] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:03:24] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:03:26] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:03:26] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:03:26] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:03:26] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:03:26] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:26] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:26] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:27] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:27] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:27] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:28] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:28] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:28] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:29] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:29] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:29] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:30] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:03:30] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:03:31] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:03:32] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:03:32] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:03:32] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:03:32] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:03:32] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:33] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:33] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:33] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:34] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:34] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:34] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:35] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:35] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:35] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:36] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:36] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:36] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:03:36] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:03:37] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:03:39] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:03:39] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:03:39] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:03:39] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:03:39] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:39] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:40] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:40] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:40] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:41] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:41] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:41] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:42] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:42] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:42] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:43] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:43] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:03:43] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:03:44] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:03:45] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:03:45] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:03:46] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:03:46] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:03:46] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:46] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:46] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:47] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:47] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:47] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:48] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:48] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:48] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:48] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:49] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:49] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:49] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:03:49] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:03:51] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:03:52] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:03:52] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:03:52] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:03:52] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:03:52] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:52] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:53] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:54] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:54] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:54] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:55] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:55] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:55] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:56] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:03:56] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:03:56] [INFO] [test_wework_flow.py]/[line: 167]/[get_all_member_list] 添加12个成员到列表 
+[2025-07-15 19:03:57] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:03:59] [INFO] [test_wework_flow.py]/[line: 178]/[get_all_member_list] 一共获取 180 名成员 
+[2025-07-15 19:03:59] [INFO] [test_wework_flow.py]/[line: 114]/[test_delete_contact] 第1名成员： 添加客户 
+[2025-07-15 19:03:59] [INFO] [test_wework_flow.py]/[line: 114]/[test_delete_contact] 第2名成员： 黄丹丹 
+[2025-07-15 19:03:59] [INFO] [test_wework_flow.py]/[line: 114]/[test_delete_contact] 第3名成员： 黄想 
+[2025-07-15 19:03:59] [INFO] [test_wework_flow.py]/[line: 114]/[test_delete_contact] 第4名成员： 黄云 
+[2025-07-15 19:03:59] [INFO] [test_wework_flow.py]/[line: 114]/[test_delete_contact] 第5名成员： 江帆 
+[2025-07-15 19:03:59] [INFO] [test_wework_flow.py]/[line: 114]/[test_delete_contact] 第6名成员： 廖涛 
+[2025-07-15 19:03:59] [INFO] [test_wework_flow.py]/[line: 114]/[test_delete_contact] 第7名成员： 刘芳 
+[2025-07-15 19:03:59] [INFO] [test_wework_flow.py]/[line: 114]/[test_delete_contact] 第8名成员： 罗伟 
+[2025-07-15 19:03:59] [INFO] [test_wework_flow.py]/[line: 114]/[test_delete_contact] 第9名成员： 秦伟 
+[2025-07-15 19:03:59] [INFO] [test_wework_flow.py]/[line: 114]/[test_delete_contact] 第10名成员： 时辉 
+[2025-07-15 19:05:41] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 19:06:12] [INFO] [test_wework_flow.py]/[line: 157]/[get_all_member_list] 开始获取所有成员列表 
+[2025-07-15 19:06:12] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:06:12] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:06:12] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:06:12] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:06:12] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:13] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:14] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:14] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:15] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:15] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:15] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:16] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:17] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:06:17] [INFO] [test_wework_flow.py]/[line: 169]/[get_all_member_list] 当前页未发现成员 
+[2025-07-15 19:06:18] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:06:19] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:06:19] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:06:20] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:06:20] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:06:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:20] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:21] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:21] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:21] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:22] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:22] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:22] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:23] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:23] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:23] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:24] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:06:24] [INFO] [test_wework_flow.py]/[line: 169]/[get_all_member_list] 当前页未发现成员 
+[2025-07-15 19:06:25] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:06:27] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:06:27] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:06:27] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:06:27] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:06:27] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:27] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:28] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:28] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:28] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:29] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:29] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:29] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:30] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:30] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:30] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:31] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:31] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:06:31] [INFO] [test_wework_flow.py]/[line: 169]/[get_all_member_list] 当前页未发现成员 
+[2025-07-15 19:06:32] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:06:34] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:06:34] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:06:34] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:06:34] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:06:34] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:34] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:34] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:35] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:35] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:35] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:36] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:36] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:36] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:37] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:37] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:37] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:38] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:06:38] [INFO] [test_wework_flow.py]/[line: 169]/[get_all_member_list] 当前页未发现成员 
+[2025-07-15 19:06:39] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:06:40] [INFO] [test_wework_flow.py]/[line: 118]/[extract_current_page_all_member] 开始提取当前页成员 
+[2025-07-15 19:06:40] [INFO] [test_wework_flow.py]/[line: 122]/[extract_current_page_all_member] 开始定位recycview 
+[2025-07-15 19:06:40] [INFO] [test_wework_flow.py]/[line: 124]/[extract_current_page_all_member] 开始定位recycview下的单个成员容器 
+[2025-07-15 19:06:40] [INFO] [test_wework_flow.py]/[line: 129]/[extract_current_page_all_member] 查找到 12 个成员容器 
+[2025-07-15 19:06:40] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:41] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:41] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:41] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:42] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:42] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:42] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:43] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:43] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:43] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:44] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:44] [INFO] [test_wework_flow.py]/[line: 134]/[extract_current_page_all_member] 开始定位每个容器的基本信息： 
+[2025-07-15 19:06:44] [INFO] [test_wework_flow.py]/[line: 153]/[extract_current_page_all_member] 当前页提取到12个成员 
+[2025-07-15 19:06:44] [INFO] [test_wework_flow.py]/[line: 169]/[get_all_member_list] 当前页未发现成员 
+[2025-07-15 19:06:45] [INFO] [test_wework_flow.py]/[line: 192]/[scrow_for_recycleview] 移动recyview 
+[2025-07-15 19:06:47] [INFO] [test_wework_flow.py]/[line: 178]/[get_all_member_list] 一共获取 0 名成员 
+[2025-07-15 21:25:02] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 21:26:22] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 21:27:43] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 21:29:45] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 21:30:50] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 21:32:16] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 21:44:31] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 21:45:27] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 21:46:26] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 21:47:50] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 21:48:47] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 21:50:00] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 

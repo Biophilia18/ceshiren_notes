@@ -5,6 +5,7 @@
 @Date    : 2025/7/14 13:31
 @Description : 
 """
+import logging
 import time
 
 from appium import webdriver
@@ -12,6 +13,8 @@ from appium.options.common import AppiumOptions
 from appium.webdriver.common.appiumby import AppiumBy
 from faker import Faker
 from selenium.common import NoSuchElementException
+
+from project_wechat_app_automatic.utils.log_util import logger
 
 
 class TestWeworkContact:
@@ -50,7 +53,7 @@ class TestWeworkContact:
         # 2.点击添加成员按钮
         # 成员多了以后需要滑动屏幕才能找到
         # self.driver.find_element(AppiumBy.XPATH, "//*[@text='添加成员']").click()
-        self.swipe_find("添加成员").click()
+        self.swipe_find(AppiumBy.XPATH, "//*[@text='添加成员']").click()
         self.driver.find_element(AppiumBy.XPATH, "//*[@text='添加成员']").click()
 
         # 3.点击手动输入添加按钮
@@ -67,6 +70,18 @@ class TestWeworkContact:
         toast_msg = self.driver.find_element(AppiumBy.XPATH, "//*[@class='android.widget.Toast']").text
         assert toast_msg == "添加成功"
 
+    def test_serach_contact(self):
+        serach_name = '江帆'
+        self.driver.find_element(AppiumBy.XPATH,"//*[@text='通讯录']").click()
+        self.driver.find_element(
+            AppiumBy.XPATH,
+            "//*[contains(@resource-id,'com.tencent.wework:id/n1z')]").click()
+        self.driver.find_element(AppiumBy.XPATH, "//*[@text='搜索']").send_keys(serach_name)
+        time.sleep(0.1)
+        self.driver.find_element(
+            AppiumBy.XPATH,
+            "//*[contains(@resource-id,'com.tencent.wework:id/knz')]").click()
+
     def swipe_window(self):
         # 滑动屏幕
         # 获取设备尺寸
@@ -79,7 +94,7 @@ class TestWeworkContact:
         end_x = width * 0.5
         end_y = height * 0.2
         self.driver.swipe(strt_x,strt_y,end_x,end_y,duration=1000)
-    def swipe_find(self, text, max_attemp=5):
+    def swipe_find(self, by, value, max_attemp=5):
         '''
         滑动查找文本，没找到滑动一次，最懂滑动5次，找到就返回元素，超出次数抛出异常
         :param text: 要查找的文本
@@ -89,7 +104,7 @@ class TestWeworkContact:
         self.driver.implicitly_wait(1)
         for  n in range(max_attemp):
             try:
-                ele = self.driver.find_element(AppiumBy.XPATH, f"//*[@text='{text}]")
+                ele = self.driver.find_element(by,value)
                 print("找到元素")
                 self.driver.implicitly_wait(15)
                 return ele
@@ -98,4 +113,120 @@ class TestWeworkContact:
                 print(f"滑动第{n+1}次")
                 self.swipe_window()
         self.driver.implicitly_wait(15)
-        raise NoSuchElementException(f"滑动之后，未找到 {text} 元素")
+        raise NoSuchElementException(f"滑动之后，未找到元素:{by},{value}")
+
+    def test_delete_contact(self):
+        # 点击通讯录
+        self.driver.find_element(AppiumBy.XPATH, "//*[@text='通讯录']").click()
+        time.sleep(0.1)
+        # 获取通讯录名单列表
+        # member_list = self.get_all_member_list()
+        #
+        # for i, member in enumerate(member_list[:10]):
+        #     logger.info(f"第{i + 1}名成员： {member['name']}")
+        self.swipe_find(
+            AppiumBy.XPATH,
+            ".//android.view.ViewGroup[contains(@resource-id,'com.tencent.wework:id/ku0')]//*[@text='张洁']"
+        ).click()
+        time.sleep(0.1)
+        self.driver.find_element(
+            AppiumBy.XPATH,
+            "//*[contains(@resource-id,'com.tencent.wework:id/n1o')]"
+        ).click()
+        time.sleep(0.1)
+        self.driver.find_element(AppiumBy.XPATH,"//*[@text='编辑成员']").click()
+        time.sleep(0.1)
+        self.swipe_find(AppiumBy.XPATH,"//*[@text='删除成员']").click()
+        time.sleep(0.1)
+        self.swipe_find(AppiumBy.XPATH,"//*[@text='删除']").click()
+
+
+
+    def extract_current_page_all_member(self):
+        """提取当前页面所有成员名字"""
+        logger.info(f"开始提取当前页成员")
+        member_list = []
+        try:
+            # 定位recyclerview
+            logger.info("开始定位recycview")
+            recycle_view = self.driver.find_element(AppiumBy.ID,"com.tencent.wework:id/kdn")
+            logger.info("开始定位recycview下的单个成员容器")
+            member_container = recycle_view.find_elements(
+                AppiumBy.XPATH,
+                ".//android.view.ViewGroup[contains(@resource-id,'com.tencent.wework:id/ku0')]"
+            )
+            logger.info(f"查找到 {len(member_container)} 个成员容器")
+
+            for index, container in enumerate(member_container):
+                # cannot unpack non-iterable WebElement object,需要使用enumerat枚举
+                try:
+                    logger.info("开始定位每个容器的基本信息：")
+                    name_element = container.find_element(
+                        AppiumBy.XPATH, ".//android.widget.TextView"
+                    )
+                    name = name_element.text
+                    if not name:
+                        continue
+                    member_info = {
+                        "index":index,
+                        "name":name,
+                        "element":container
+                    }
+                    member_list.append(member_info)
+                    time.sleep(0.3)
+                except NoSuchElementException:
+                    logger.warning(f"索引{index}的成员信息不完整，已跳过")
+                    continue
+        except Exception as e:
+            logger.error(f"提取成员失败：{str(e)}")
+        logger.info(f"当前页提取到{len(member_list)}个成员")
+        return member_list
+
+    def get_all_member_list(self,max_attempt=5):
+        logger.info(f"开始获取所有成员列表")
+        all_member = []
+        attempt = 0
+        while attempt < max_attempt:
+            # 获取当前屏幕成员
+            logger.info(f"第{attempt+1}次尝试")
+            current_member = self.extract_current_page_all_member()
+            # 检查新成员
+            new_members = [m for m in current_member if m not in current_member]
+            if new_members:
+                all_member.extend(new_members)
+                logger.info(f"添加{len(new_members)}个成员到列表")
+            else:
+                logger.info(f"当前页未发现成员")
+            # 在recycleview的rect范围内滑动
+            self.scrow_for_recycleview()
+            time.sleep(1.5)
+            attempt += 1
+            # 到达底部
+            if not current_member:
+                logger.info(f"到达底部停止滑动")
+                break
+        logger.info(f"一共获取 {len(all_member)} 名成员")
+        return all_member
+
+    def scrow_for_recycleview(self):
+        """recyleview专用滑动操作"""
+        try:
+            recycle_view = self.driver.find_element(
+                AppiumBy.ID,"com.tencent.wework:id/kdn"
+            )
+            rect = recycle_view.rect
+            start_x = rect['x'] + rect['width'] / 2
+            start_y = rect['y'] + rect['height'] * 0.8
+            end_y = rect['y'] + rect['height'] * 0.2
+            self.driver.swipe(start_x,start_y,start_x,end_y,800)
+            logger.info(f"移动recyview")
+        except Exception as e:
+            logger.error(f"滚动失败：{str(e)}")
+            window_size = self.driver.get_window_size()
+            self.driver.swipe(
+                window_size['width'] * 0.5,
+                window_size['height'] * 0.8,
+                window_size['width'] * 0.5,
+                window_size['height'] * 0.2,
+                800
+            )

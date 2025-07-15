@@ -28,7 +28,7 @@ class ManualInputPage(WeworkApp):
         self.find_and_sendkeys(*self.__BTN_NAME, username)
         self.find_and_sendkeys(*self.__BTN_PHONE, mobile)
         self.find_and_sendkeys(*self.__BTN_MAIL, email)
-        self.swipe_find("保存").click()
+        self.swipe_find(*self.__BTN_SAVE).click()
         # self.find_and_click((*self.__BTN_SAVE))
         # self.driver.find_element(AppiumBy.XPATH, "//*[@text='保存']").click()
         from project_wechat_app_automatic.page_object.add_member_page import AddMemberPage

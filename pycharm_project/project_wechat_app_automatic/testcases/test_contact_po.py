@@ -37,3 +37,5 @@ class TestContact:
             quick_input_member(username, mobile, email). \
             get_toast_text()
         assert tips == "添加成功"
+    def test_delete_member(self):
+        pass
