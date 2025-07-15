@@ -1,0 +1,31 @@
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:error_handler.py:32 开始查找元素：//*[@text='添加成员']
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:31 查找单个元素的定位: xpath, //*[@text='添加成员']
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:error_handler.py:36 未找到元素//*[@text='添加成员'],处理异常
+[33mWARNING [0m project_wechat_app_automatic.utils.log_util:utils.py:57 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\images\2025-07-15-15-03-55.png
+[33mWARNING [0m project_wechat_app_automatic.utils.log_util:utils.py:57 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\page_source\2025-07-15-15-03-55.xml
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:154 没有找到元素，开始滑动查找
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:155 滑动第1次
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:129 设备尺寸为：{'width': 810, 'height': 1440}
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:136 滑动起始坐标为：405.0,1152.0.结束坐标为：405.0,288.0
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:error_handler.py:32 开始查找元素：//*[@text='添加成员']
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:31 查找单个元素的定位: xpath, //*[@text='添加成员']
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:150 找到元素<appium.webdriver.webelement.WebElement (session="425b6b6c-416b-4084-ac1c-5e5bd13332cc", element="00000000-0000-0047-7fff-ffff000002cc")>
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:54 查找元素 xpath,//*[@text='手动输入添加']并点击
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:65 查找元素 xpath,//*[@text='姓名']/../*[@text='必填'] 并输入内容：罗伟
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:65 查找元素 xpath,//*[@text='手机']/..//*[@text='选填'] 并输入内容：13240494460
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:65 查找元素 xpath,//*[@text='企业邮箱']/../*[@text='必填'] 并输入内容：ceshi
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:error_handler.py:32 开始查找元素：//*[@text='保存']
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:31 查找单个元素的定位: xpath, //*[@text='保存']
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:error_handler.py:36 未找到元素//*[@text='保存'],处理异常
+[33mWARNING [0m project_wechat_app_automatic.utils.log_util:utils.py:57 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\images\2025-07-15-15-04-07.png
+[33mWARNING [0m project_wechat_app_automatic.utils.log_util:utils.py:57 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\page_source\2025-07-15-15-04-07.xml
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:154 没有找到元素，开始滑动查找
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:155 滑动第1次
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:129 设备尺寸为：{'width': 810, 'height': 1440}
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:136 滑动起始坐标为：405.0,1152.0.结束坐标为：405.0,288.0
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:error_handler.py:32 开始查找元素：//*[@text='保存']
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:31 查找单个元素的定位: xpath, //*[@text='保存']
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:150 找到元素<appium.webdriver.webelement.WebElement (session="425b6b6c-416b-4084-ac1c-5e5bd13332cc", element="00000000-0000-0049-7fff-ffff00000441")>
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:error_handler.py:32 开始查找元素：//*[@class='android.widget.Toast']
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:31 查找单个元素的定位: xpath, //*[@class='android.widget.Toast']
+[32mINFO    [0m project_wechat_app_automatic.utils.log_util:base_page.py:164 获取到的文本是：添加成功

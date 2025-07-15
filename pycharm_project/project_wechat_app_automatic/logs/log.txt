@@ -1,0 +1,147 @@
+[2025-07-15 14:42:31] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 14:43:23] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 14:45:14] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 14:45:41] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='添加成员'] 
+[2025-07-15 14:45:41] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='添加成员'] 
+[2025-07-15 14:45:43] [INFO] [error_handler.py]/[line: 36]/[run] 未找到元素//*[@text='添加成员'],处理异常 
+[2025-07-15 14:45:43] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\images\2025-07-15-14-45-43.png 
+[2025-07-15 14:45:43] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\page_source\2025-07-15-14-45-43.xml 
+[2025-07-15 14:45:43] [INFO] [base_page.py]/[line: 154]/[swipe_find] 没有找到元素，开始滑动查找 
+[2025-07-15 14:45:43] [INFO] [base_page.py]/[line: 155]/[swipe_find] 滑动第1次 
+[2025-07-15 14:45:43] [INFO] [base_page.py]/[line: 129]/[swipe_window] 设备尺寸为：{'width': 810, 'height': 1440} 
+[2025-07-15 14:45:43] [INFO] [base_page.py]/[line: 136]/[swipe_window] 滑动起始坐标为：405.0,1152.0.结束坐标为：405.0,288.0 
+[2025-07-15 14:45:46] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='添加成员'] 
+[2025-07-15 14:45:46] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='添加成员'] 
+[2025-07-15 14:45:46] [INFO] [base_page.py]/[line: 150]/[swipe_find] 找到元素<appium.webdriver.webelement.WebElement (session="536781fa-ed9b-4bb0-886b-6dace7d5c17f", element="00000000-0000-0011-7fff-ffff000002c9")> 
+[2025-07-15 14:45:48] [INFO] [base_page.py]/[line: 54]/[find_and_click] 查找元素 xpath,//*[@text='手动输入添加']并点击 
+[2025-07-15 14:45:49] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='姓名']/../*[@text='必填'] 并输入内容：王桂荣 
+[2025-07-15 14:45:51] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='手机']/..//*[@text='选填'] 并输入内容：13022678703 
+[2025-07-15 14:45:52] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='企业邮箱']/../*[@text='必填'] 并输入内容：ceshi 
+[2025-07-15 14:45:53] [INFO] [base_page.py]/[line: 54]/[find_and_click] 查找元素 xpath,//*[@text='保存']并点击 
+[2025-07-15 14:47:05] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 14:47:34] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='添加成员'] 
+[2025-07-15 14:47:34] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='添加成员'] 
+[2025-07-15 14:47:35] [INFO] [error_handler.py]/[line: 36]/[run] 未找到元素//*[@text='添加成员'],处理异常 
+[2025-07-15 14:47:35] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\images\2025-07-15-14-47-35.png 
+[2025-07-15 14:47:36] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\page_source\2025-07-15-14-47-36.xml 
+[2025-07-15 14:47:36] [INFO] [base_page.py]/[line: 154]/[swipe_find] 没有找到元素，开始滑动查找 
+[2025-07-15 14:47:36] [INFO] [base_page.py]/[line: 155]/[swipe_find] 滑动第1次 
+[2025-07-15 14:47:36] [INFO] [base_page.py]/[line: 129]/[swipe_window] 设备尺寸为：{'width': 810, 'height': 1440} 
+[2025-07-15 14:47:36] [INFO] [base_page.py]/[line: 136]/[swipe_window] 滑动起始坐标为：405.0,1152.0.结束坐标为：405.0,288.0 
+[2025-07-15 14:47:39] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='添加成员'] 
+[2025-07-15 14:47:39] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='添加成员'] 
+[2025-07-15 14:47:39] [INFO] [base_page.py]/[line: 150]/[swipe_find] 找到元素<appium.webdriver.webelement.WebElement (session="b6fba8da-c137-4f0d-8a12-c001878f3108", element="00000000-0000-001d-7fff-ffff000002c8")> 
+[2025-07-15 14:47:40] [INFO] [base_page.py]/[line: 54]/[find_and_click] 查找元素 xpath,//*[@text='手动输入添加']并点击 
+[2025-07-15 14:47:41] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='姓名']/../*[@text='必填'] 并输入内容：李建国 
+[2025-07-15 14:47:44] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='手机']/..//*[@text='选填'] 并输入内容：18195805811 
+[2025-07-15 14:47:45] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='企业邮箱']/../*[@text='必填'] 并输入内容：ceshi 
+[2025-07-15 14:49:00] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 14:49:27] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='添加成员'] 
+[2025-07-15 14:49:27] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='添加成员'] 
+[2025-07-15 14:49:29] [INFO] [error_handler.py]/[line: 36]/[run] 未找到元素//*[@text='添加成员'],处理异常 
+[2025-07-15 14:49:29] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\images\2025-07-15-14-49-29.png 
+[2025-07-15 14:49:29] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\page_source\2025-07-15-14-49-29.xml 
+[2025-07-15 14:49:30] [INFO] [base_page.py]/[line: 154]/[swipe_find] 没有找到元素，开始滑动查找 
+[2025-07-15 14:49:30] [INFO] [base_page.py]/[line: 155]/[swipe_find] 滑动第1次 
+[2025-07-15 14:49:30] [INFO] [base_page.py]/[line: 129]/[swipe_window] 设备尺寸为：{'width': 810, 'height': 1440} 
+[2025-07-15 14:49:30] [INFO] [base_page.py]/[line: 136]/[swipe_window] 滑动起始坐标为：405.0,1152.0.结束坐标为：405.0,288.0 
+[2025-07-15 14:49:33] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='添加成员'] 
+[2025-07-15 14:49:33] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='添加成员'] 
+[2025-07-15 14:49:33] [INFO] [base_page.py]/[line: 150]/[swipe_find] 找到元素<appium.webdriver.webelement.WebElement (session="30d1095d-a2f8-460a-ab36-211b5c057584", element="00000000-0000-0027-7fff-ffff000002d6")> 
+[2025-07-15 14:49:35] [INFO] [base_page.py]/[line: 54]/[find_and_click] 查找元素 xpath,//*[@text='手动输入添加']并点击 
+[2025-07-15 14:49:36] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='姓名']/../*[@text='必填'] 并输入内容：许畅 
+[2025-07-15 14:49:38] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='手机']/..//*[@text='选填'] 并输入内容：18111926928 
+[2025-07-15 14:49:39] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='企业邮箱']/../*[@text='必填'] 并输入内容：ceshi 
+[2025-07-15 14:51:59] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 14:52:26] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='添加成员'] 
+[2025-07-15 14:52:26] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='添加成员'] 
+[2025-07-15 14:52:27] [INFO] [error_handler.py]/[line: 36]/[run] 未找到元素//*[@text='添加成员'],处理异常 
+[2025-07-15 14:52:27] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\images\2025-07-15-14-52-27.png 
+[2025-07-15 14:52:27] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\page_source\2025-07-15-14-52-27.xml 
+[2025-07-15 14:52:28] [INFO] [base_page.py]/[line: 154]/[swipe_find] 没有找到元素，开始滑动查找 
+[2025-07-15 14:52:28] [INFO] [base_page.py]/[line: 155]/[swipe_find] 滑动第1次 
+[2025-07-15 14:52:28] [INFO] [base_page.py]/[line: 129]/[swipe_window] 设备尺寸为：{'width': 810, 'height': 1440} 
+[2025-07-15 14:52:28] [INFO] [base_page.py]/[line: 136]/[swipe_window] 滑动起始坐标为：405.0,1152.0.结束坐标为：405.0,288.0 
+[2025-07-15 14:52:31] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='添加成员'] 
+[2025-07-15 14:52:31] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='添加成员'] 
+[2025-07-15 14:52:31] [INFO] [base_page.py]/[line: 150]/[swipe_find] 找到元素<appium.webdriver.webelement.WebElement (session="31262c0f-6b6a-4727-849c-5192fe11d2d4", element="00000000-0000-0032-7fff-ffff000002d9")> 
+[2025-07-15 14:52:33] [INFO] [base_page.py]/[line: 54]/[find_and_click] 查找元素 xpath,//*[@text='手动输入添加']并点击 
+[2025-07-15 14:52:34] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='姓名']/../*[@text='必填'] 并输入内容：江帆 
+[2025-07-15 14:52:36] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='手机']/..//*[@text='选填'] 并输入内容：15544154902 
+[2025-07-15 14:52:37] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='企业邮箱']/../*[@text='必填'] 并输入内容：ceshi 
+[2025-07-15 14:52:38] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='保存'] 
+[2025-07-15 14:52:38] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='保存'] 
+[2025-07-15 14:52:39] [INFO] [error_handler.py]/[line: 36]/[run] 未找到元素//*[@text='保存'],处理异常 
+[2025-07-15 14:52:39] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\images\2025-07-15-14-52-39.png 
+[2025-07-15 14:52:39] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\page_source\2025-07-15-14-52-39.xml 
+[2025-07-15 14:52:40] [INFO] [base_page.py]/[line: 154]/[swipe_find] 没有找到元素，开始滑动查找 
+[2025-07-15 14:52:40] [INFO] [base_page.py]/[line: 155]/[swipe_find] 滑动第1次 
+[2025-07-15 14:52:40] [INFO] [base_page.py]/[line: 129]/[swipe_window] 设备尺寸为：{'width': 810, 'height': 1440} 
+[2025-07-15 14:52:40] [INFO] [base_page.py]/[line: 136]/[swipe_window] 滑动起始坐标为：405.0,1152.0.结束坐标为：405.0,288.0 
+[2025-07-15 14:52:42] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='保存'] 
+[2025-07-15 14:52:42] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='保存'] 
+[2025-07-15 14:52:42] [INFO] [base_page.py]/[line: 150]/[swipe_find] 找到元素<appium.webdriver.webelement.WebElement (session="31262c0f-6b6a-4727-849c-5192fe11d2d4", element="00000000-0000-0034-7fff-ffff00000429")> 
+[2025-07-15 14:54:24] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 14:54:52] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='添加成员'] 
+[2025-07-15 14:54:52] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='添加成员'] 
+[2025-07-15 14:54:54] [INFO] [error_handler.py]/[line: 36]/[run] 未找到元素//*[@text='添加成员'],处理异常 
+[2025-07-15 14:54:54] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\images\2025-07-15-14-54-54.png 
+[2025-07-15 14:54:54] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\page_source\2025-07-15-14-54-54.xml 
+[2025-07-15 14:54:55] [INFO] [base_page.py]/[line: 154]/[swipe_find] 没有找到元素，开始滑动查找 
+[2025-07-15 14:54:55] [INFO] [base_page.py]/[line: 155]/[swipe_find] 滑动第1次 
+[2025-07-15 14:54:55] [INFO] [base_page.py]/[line: 129]/[swipe_window] 设备尺寸为：{'width': 810, 'height': 1440} 
+[2025-07-15 14:54:55] [INFO] [base_page.py]/[line: 136]/[swipe_window] 滑动起始坐标为：405.0,1152.0.结束坐标为：405.0,288.0 
+[2025-07-15 14:54:57] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='添加成员'] 
+[2025-07-15 14:54:57] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='添加成员'] 
+[2025-07-15 14:54:57] [INFO] [base_page.py]/[line: 150]/[swipe_find] 找到元素<appium.webdriver.webelement.WebElement (session="19aa0c1e-4bcc-475e-a0c9-a13088adba33", element="00000000-0000-003c-7fff-ffff000002c8")> 
+[2025-07-15 14:54:59] [INFO] [base_page.py]/[line: 54]/[find_and_click] 查找元素 xpath,//*[@text='手动输入添加']并点击 
+[2025-07-15 14:55:00] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='姓名']/../*[@text='必填'] 并输入内容：王晨 
+[2025-07-15 14:55:02] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='手机']/..//*[@text='选填'] 并输入内容：18206028880 
+[2025-07-15 14:55:03] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='企业邮箱']/../*[@text='必填'] 并输入内容：ceshi 
+[2025-07-15 14:55:04] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='保存'] 
+[2025-07-15 14:55:04] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='保存'] 
+[2025-07-15 14:55:06] [INFO] [error_handler.py]/[line: 36]/[run] 未找到元素//*[@text='保存'],处理异常 
+[2025-07-15 14:55:06] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\images\2025-07-15-14-55-06.png 
+[2025-07-15 14:55:06] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\page_source\2025-07-15-14-55-06.xml 
+[2025-07-15 14:55:06] [INFO] [base_page.py]/[line: 154]/[swipe_find] 没有找到元素，开始滑动查找 
+[2025-07-15 14:55:06] [INFO] [base_page.py]/[line: 155]/[swipe_find] 滑动第1次 
+[2025-07-15 14:55:06] [INFO] [base_page.py]/[line: 129]/[swipe_window] 设备尺寸为：{'width': 810, 'height': 1440} 
+[2025-07-15 14:55:06] [INFO] [base_page.py]/[line: 136]/[swipe_window] 滑动起始坐标为：405.0,1152.0.结束坐标为：405.0,288.0 
+[2025-07-15 14:55:08] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='保存'] 
+[2025-07-15 14:55:08] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='保存'] 
+[2025-07-15 14:55:09] [INFO] [base_page.py]/[line: 150]/[swipe_find] 找到元素<appium.webdriver.webelement.WebElement (session="19aa0c1e-4bcc-475e-a0c9-a13088adba33", element="00000000-0000-003e-7fff-ffff00000433")> 
+[2025-07-15 14:55:09] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@class='android.widget.Toast'] 
+[2025-07-15 14:55:09] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@class='android.widget.Toast'] 
+[2025-07-15 14:55:11] [INFO] [base_page.py]/[line: 164]/[get_toast_tips] 获取到的文本是：添加成功 
+[2025-07-15 15:03:28] [INFO] [conftest.py]/[line: 15]/[<module>] 当前项目路径为 E:\FileMgr\ceshiren\pycharm_project 
+[2025-07-15 15:03:53] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='添加成员'] 
+[2025-07-15 15:03:53] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='添加成员'] 
+[2025-07-15 15:03:55] [INFO] [error_handler.py]/[line: 36]/[run] 未找到元素//*[@text='添加成员'],处理异常 
+[2025-07-15 15:03:55] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\images\2025-07-15-15-03-55.png 
+[2025-07-15 15:03:55] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\page_source\2025-07-15-15-03-55.xml 
+[2025-07-15 15:03:55] [INFO] [base_page.py]/[line: 154]/[swipe_find] 没有找到元素，开始滑动查找 
+[2025-07-15 15:03:55] [INFO] [base_page.py]/[line: 155]/[swipe_find] 滑动第1次 
+[2025-07-15 15:03:55] [INFO] [base_page.py]/[line: 129]/[swipe_window] 设备尺寸为：{'width': 810, 'height': 1440} 
+[2025-07-15 15:03:55] [INFO] [base_page.py]/[line: 136]/[swipe_window] 滑动起始坐标为：405.0,1152.0.结束坐标为：405.0,288.0 
+[2025-07-15 15:03:58] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='添加成员'] 
+[2025-07-15 15:03:58] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='添加成员'] 
+[2025-07-15 15:03:59] [INFO] [base_page.py]/[line: 150]/[swipe_find] 找到元素<appium.webdriver.webelement.WebElement (session="425b6b6c-416b-4084-ac1c-5e5bd13332cc", element="00000000-0000-0047-7fff-ffff000002cc")> 
+[2025-07-15 15:04:00] [INFO] [base_page.py]/[line: 54]/[find_and_click] 查找元素 xpath,//*[@text='手动输入添加']并点击 
+[2025-07-15 15:04:01] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='姓名']/../*[@text='必填'] 并输入内容：罗伟 
+[2025-07-15 15:04:03] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='手机']/..//*[@text='选填'] 并输入内容：13240494460 
+[2025-07-15 15:04:04] [INFO] [base_page.py]/[line: 65]/[find_and_sendkeys] 查找元素 xpath,//*[@text='企业邮箱']/../*[@text='必填'] 并输入内容：ceshi 
+[2025-07-15 15:04:05] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='保存'] 
+[2025-07-15 15:04:05] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='保存'] 
+[2025-07-15 15:04:07] [INFO] [error_handler.py]/[line: 36]/[run] 未找到元素//*[@text='保存'],处理异常 
+[2025-07-15 15:04:07] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\images\2025-07-15-15-04-07.png 
+[2025-07-15 15:04:07] [WARNING] [utils.py]/[line: 57]/[save_data] 资源保存路径：E:\FileMgr\ceshiren\pycharm_project\page_source\2025-07-15-15-04-07.xml 
+[2025-07-15 15:04:07] [INFO] [base_page.py]/[line: 154]/[swipe_find] 没有找到元素，开始滑动查找 
+[2025-07-15 15:04:07] [INFO] [base_page.py]/[line: 155]/[swipe_find] 滑动第1次 
+[2025-07-15 15:04:07] [INFO] [base_page.py]/[line: 129]/[swipe_window] 设备尺寸为：{'width': 810, 'height': 1440} 
+[2025-07-15 15:04:07] [INFO] [base_page.py]/[line: 136]/[swipe_window] 滑动起始坐标为：405.0,1152.0.结束坐标为：405.0,288.0 
+[2025-07-15 15:04:09] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@text='保存'] 
+[2025-07-15 15:04:09] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@text='保存'] 
+[2025-07-15 15:04:10] [INFO] [base_page.py]/[line: 150]/[swipe_find] 找到元素<appium.webdriver.webelement.WebElement (session="425b6b6c-416b-4084-ac1c-5e5bd13332cc", element="00000000-0000-0049-7fff-ffff00000441")> 
+[2025-07-15 15:04:10] [INFO] [error_handler.py]/[line: 32]/[run] 开始查找元素：//*[@class='android.widget.Toast'] 
+[2025-07-15 15:04:10] [INFO] [base_page.py]/[line: 31]/[find_ele] 查找单个元素的定位: xpath, //*[@class='android.widget.Toast'] 
+[2025-07-15 15:04:11] [INFO] [base_page.py]/[line: 164]/[get_toast_tips] 获取到的文本是：添加成功 
