@@ -1,0 +1,15 @@
+# 获取token测试用例
+name: "删除部门"
+description: "删除指定id的部门"
+request:
+    method: GET
+    url: https://qyapi.weixin.qq.com/cgi-bin/department/delete
+    params:
+        access_token: "{{access_token}}"
+        id: "{{id}}"
+extract:
+    errmsg: "$.errmsg"
+validate:
+    - type: eq
+      expected: 0
+      actual: "$.errcode"

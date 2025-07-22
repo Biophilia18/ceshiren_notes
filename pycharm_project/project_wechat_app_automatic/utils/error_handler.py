@@ -48,7 +48,7 @@ def handle_popup(func):
             )
         # 遍历黑名单列表
         for p in popup_handles:
-            baseapge.set_implicitly_wait()
+            baseapge.set_implicitly_time()
             eles = baseapge.driver.find_elements(*p)
             if len(eles) > 0:
                 baseapge.driver.find_elements(*p)[0].click()

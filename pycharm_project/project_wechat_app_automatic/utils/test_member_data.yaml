@@ -1,0 +1,16 @@
+- username: 郭秀英
+  phone: '18274671812'
+  email: yong13@example.org
+  expected: 添加成功
+- username: 居艳
+  phone: '13690703603'
+  email: mayong@example.net
+  expected: 添加成功
+- username: 雷芳
+  phone: '18769183317'
+  email: maogang@example.org
+  expected: 添加成功
+- username: 孙桂芳
+  phone: '13280663548'
+  email: cuimin@example.net
+  expected: 添加成功

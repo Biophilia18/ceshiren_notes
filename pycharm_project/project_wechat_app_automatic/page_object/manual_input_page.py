@@ -14,7 +14,8 @@ from project_wechat_app_automatic.page_object.wework_app import WeworkApp
 class ManualInputPage(WeworkApp):
     __BTN_NAME = AppiumBy.XPATH, "//*[@text='姓名']/../*[@text='必填']"
     __BTN_PHONE = AppiumBy.XPATH, "//*[@text='手机']/..//*[@text='选填']"
-    __BTN_MAIL = AppiumBy.XPATH, "//*[@text='企业邮箱']/../*[@text='必填']"
+    __BTN_MAIL = AppiumBy.XPATH, "//*[@text='邮箱']/../*[@text='选填']"
+    # __BTN_MAIL = AppiumBy.XPATH, "//*[@text='企业邮箱']/../*[@text='必填']"
     __BTN_SAVE = AppiumBy.XPATH, "//*[@text='保存']"
 
     @allure.step("快捷输入成员信息")

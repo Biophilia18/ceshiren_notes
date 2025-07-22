@@ -20,7 +20,7 @@ class ContactPage(WeworkApp):
     def goto_add_member_page(self):
         '''跳转添加成员页面'''
         # 点击添加成员按钮
-        self.swipe_find("添加成员").click()
+        self.swipe_find(AppiumBy.XPATH, "//*[@text='添加成员']").click()
         self.driver.find_element(AppiumBy.XPATH, "//*[@text='添加成员']").click()
         # self.driver.find_element(AppiumBy.XPATH, "//*[@text='添加成员']").click()
         return AddMemberPage(self.driver)
@@ -35,3 +35,7 @@ class ContactPage(WeworkApp):
         except NoSuchElementException:
             logger.warning(f"未找到通讯录人数统计信息")
             return 0
+    def get_name_info(self, name):
+        self.swipe_find(AppiumBy.XPATH,f"//*[@text='{name}']").click()
+        from project_wechat_app_automatic.page_object.member_info_page import MemberInfoPage
+        return MemberInfoPage(self.driver)

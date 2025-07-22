@@ -1,0 +1,19 @@
+# 获取token测试用例
+name: "创建部门"
+description: "创建新的部门"
+request:
+    method: POST
+    url: https://qyapi.weixin.qq.com/cgi-bin/department/create
+    params:
+        access_token: "{{access_token}}"
+    json:
+      name: "海星实力研发中心"
+      name_en: "HXSLDS"
+      parentid: 1
+extract:
+    id: "$.id"
+    errmsg: "$.errmsg"
+validate:
+    - type: eq
+      expected: 0
+      actual: "$.errcode"

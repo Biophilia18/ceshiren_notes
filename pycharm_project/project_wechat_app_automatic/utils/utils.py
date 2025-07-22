@@ -8,6 +8,8 @@
 import os.path
 import time
 
+import yaml
+
 from project_wechat_app_automatic.conftest import root_path
 from project_wechat_app_automatic.utils.log_util import logger
 
@@ -56,3 +58,11 @@ class Utils:
         file_path = os.path.join(target_dir, file_name)
         logger.warning(f"资源保存路径：{file_path}")
         return file_path
+def load_test_data(filename):
+    try:
+        with open(filename,'r',encoding='utf-8') as f:
+            test_data = yaml.safe_load(f)
+            logger.info(f"从{filename}中加载{len(test_data)}条数据。")
+            return test_data
+    except FileExistsError as e:
+        logger.warning(f"文件不存在，{str(e)}")
