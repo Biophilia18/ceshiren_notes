@@ -1,0 +1,14 @@
+-
+  feature: 用户模块
+  story: 登录功能
+  title: 获取管理员access_token
+  request:
+    method: GET
+    url: https://qyapi.weixin.qq.com/cgi-bin/gettoken
+    params:
+      corpid: "wwec205a317a6fa9af"
+      corpsecret: "aN6o9QVwd-ZytR3OpCf9gEVMRgt4zEhxmTrfmHAw6jw"
+  extract:
+    access_token: "$.access_token"
+  validate:
+    - eq: [status_code, 200]

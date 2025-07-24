@@ -1,0 +1,4 @@
+pytest-base-url
+pytest-html
+pytest-xdist
+pytest-ordering
