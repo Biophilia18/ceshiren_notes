@@ -2,3 +2,5 @@
 /venv
 /report
 /.pytest_cache
+/images
+/page_source

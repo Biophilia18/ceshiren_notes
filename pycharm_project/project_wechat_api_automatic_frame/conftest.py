@@ -9,7 +9,7 @@ import pytest
 
 
 @pytest.fixture(scope="session", autouse=True)
-def clean_extract_vars():
+def clean_extract_yaml():
     """每个测试用例执行前清空变量"""
     with open("extract.yaml", "w") as f:
         f.write("")

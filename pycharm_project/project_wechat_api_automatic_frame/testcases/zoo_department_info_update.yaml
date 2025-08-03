@@ -1,0 +1,16 @@
+-
+  feature: 企微部门管理
+  story: 部门更新接口
+  title: 验证修改部门name成功并正常返回
+  request:
+    method: POST
+    url:  https://qyapi.weixin.qq.com/cgi-bin/department/update
+    params:
+      access_token: "${read_yaml(access_token)}"
+    json:
+      id: 2,
+      name: "广州研发中心"
+  extract:
+    errcode: [json,'$.errcode',0]
+    errmsg: [json,'$.errmsg',0]
+  validate: null
