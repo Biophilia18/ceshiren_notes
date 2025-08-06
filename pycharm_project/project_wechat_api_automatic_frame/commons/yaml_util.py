@@ -18,12 +18,28 @@ def read_yaml_all():
         return yaml.safe_load(f)
 
 
+# def read_testcase(yaml_path):
+#     with open(yaml_path, encoding="utf-8") as f:
+#         val = yaml.safe_load(f)
+#         if val is None:
+#             raise ValueError(f"yaml文件为空或内容无效：{yaml_path}")
+#         return val
 def read_testcase(yaml_path):
     with open(yaml_path, encoding="utf-8") as f:
-        val = yaml.safe_load(f)
-        if val is None:
+        case_list = yaml.safe_load(f)  # 值是字典元素的list
+        if case_list is None:
             raise ValueError(f"yaml文件为空或内容无效：{yaml_path}")
-        return val
+        elif len(case_list) >= 2:
+            print("流程用例 [{}, {}, {}] 改成  [[{}, {}, {}]]")  # parametrize解包一层
+            return [case_list]
+        else:
+            # print("单接口或者DDT数据驱动用例 [{}]")
+            if "parametrize" in dict(*case_list).keys():
+                print("数据驱动用例。  [{正例}, {反例}, {反例}]")
+                return case_list
+            else:
+                print("单接口用例")
+                return case_list
 
 
 def write_yaml(data: dict):

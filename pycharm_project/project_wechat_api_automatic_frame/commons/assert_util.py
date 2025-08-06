@@ -6,8 +6,9 @@
 @Description : 
 """
 import copy
-
 import pymysql
+
+from project_wechat_api_automatic_frame.commons.log_utli import logger
 
 
 class AssertUtil:
@@ -18,22 +19,25 @@ class AssertUtil:
         try:
             cp_res.json = cp_res.json()
         except Exception:
-            cp_res.json = {"msg":"response is not belong to json type"}
+            cp_res.json = {"msg": "response is not belong to json type"}
         # 循环判断断言
         for msg,expected_and_actual in value.items():
             # actual此时为表达式，未替换
-            expected_val, actual = expected_and_actual[0],expected_and_actual[1]
+            expected_val, actual = expected_and_actual[0], expected_and_actual[1]
             # # 根据属性获取实际的值
-            # try:
-            # except
-            actual_val = getattr(cp_res, actual)
-            print(f"断言信息处理：类型：{assert_type},msg:{msg}, 预期：{expected_val},实际：{actual_val}")
+            try:
+                actual_val = getattr(cp_res, actual)
+            except Exception:
+                actual_val = actual
+            # print(f"断言信息处理：类型：{assert_type},msg:{msg}, 预期：{expected_val},实际：{actual_val}")
             # 判断断言
             match assert_type:
                 case "equals":
                     assert expected_val == actual_val, msg
+                    logger.info(f"【断言通过】{msg}: 预期={expected_val}, 实际={actual_val} " + "\n")
                 case "contains":
                     assert expected_val in actual_val, msg
+                    logger.info(f"【断言通过】{msg}: '{expected_val}' 包含于 '{actual_val}' " + "\n")
 
     def connect_database(self):
         try:

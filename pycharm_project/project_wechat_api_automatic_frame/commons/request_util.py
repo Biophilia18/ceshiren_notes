@@ -7,6 +7,8 @@
 """
 import requests
 
+from project_wechat_api_automatic_frame.commons.log_utli import logger
+
 
 class RequestUtil:
     def __init__(self):
@@ -17,6 +19,8 @@ class RequestUtil:
         # 处理参数
         # for key, value in kwargs.items():
         #     if key == "params" and "access_token" in kwargs['params']:
+        logger.info(f"【请求发送】Method: {kwargs.get('method')}, URL: {kwargs.get('url')}")
+        # logger.debug(f"请求参数: {kwargs}")  # 详细参数用debug级别
         # 检查必要参数
         required_fields = ['url', 'method']
         missing = [field for field in required_fields if field not in kwargs]
@@ -25,5 +29,10 @@ class RequestUtil:
             # 添加默认超时设置（防止永久等待）
         if 'timeout' not in kwargs:
             kwargs['timeout'] = 10  # 默认10秒超时
-
-        return self.sess.request(**kwargs)
+        # 记录参数
+        for key, val in kwargs.items():
+            logger.info(f"请求{key} 参数：{val}")
+        res = self.sess.request(**kwargs)
+        logger.info(f"【响应接收】状态码: {res.status_code}, 耗时: {res.elapsed.total_seconds()}s")
+        logger.debug(f"响应内容: {res.text}")  # 详细响应用debug级别
+        return res

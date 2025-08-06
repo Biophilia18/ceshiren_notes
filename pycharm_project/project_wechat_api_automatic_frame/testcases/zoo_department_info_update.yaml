@@ -1,5 +1,24 @@
 -
-  feature: 企微部门管理
+  feature: 企微部门管理-流程测试
+  story: 部门创建接口
+  title: 验证创建部门并正常返回
+  request:
+    method: POST
+    url:  "https://qyapi.weixin.qq.com/cgi-bin/department/create"
+    params:
+      access_token: "${read_yaml(access_token)}"
+    json:
+      name: "西研中心"
+      parentid: 1
+  extract:
+    create_errcode: [json,'$.errcode',0]
+    create_errmsg: [json,'$.errmsg',0]
+    create_departid: [json,'$.id', 0]
+  validate:
+    contains:
+      断言返回信息包含created: [created, "${read_yaml(create_errmsg)}"]
+-
+  feature: 企微部门管理-流程测试
   story: 部门更新接口
   title: 验证修改部门name成功并正常返回
   request:
@@ -8,9 +27,27 @@
     params:
       access_token: "${read_yaml(access_token)}"
     json:
-      id: 2,
-      name: "广州研发中心"
+      id: "${read_yaml(create_departid)}"
+      name: "广心_修改"
   extract:
-    errcode: [json,'$.errcode',0]
-    errmsg: [json,'$.errmsg',0]
-  validate: null
+    modify_errcode: [json,'$.errcode',0]
+    modify_errmsg: [json,'$.errmsg',0]
+  validate:
+    contains:
+      断言返回信息包含update: [updated, "${read_yaml(modify_errmsg)}"]
+-
+  feature: 企微部门管理-流程测试
+  story: 部门删除接口
+  title: 验证删除部门并正常返回
+  request:
+    method: POST
+    url:  https://qyapi.weixin.qq.com/cgi-bin/department/delete
+    params:
+      access_token: "${read_yaml(access_token)}"
+      id: "${read_yaml(create_departid)}"
+  extract:
+    delete_errcode: [json,'$.errcode',0]
+    delete_errmsg: [json,'$.errmsg',0]
+  validate:
+    contains:
+      断言返回信息包含delete: [deleted, "${read_yaml(delete_errmsg)}"]
