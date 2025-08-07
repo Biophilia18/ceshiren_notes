@@ -72,3 +72,47 @@ class ExtractUtil:
             data_str = data_str.replace(old_val, new_val)
             # print(f"new val:{new_val}, old val:{old_val}, 请求时的值:{data_str}")
         return yaml.safe_load(data_str)
+
+    def use_extract_value_ddt(self, data: dict, data_row: dict = None):
+        """替换形如 ${fun()} 或 ${data.xxx} 的表达式"""
+        # 将字典转为字符串处理
+        data_str = yaml.safe_dump(data)
+
+        # 替换数据驱动变量 ${data.xxx}
+        if data_row:
+            for key, value in data_row.items():
+                placeholder = f"${{data.{key}}}"
+                # 处理列表类型（如 department 字段）
+                if isinstance(value, list):
+                    value_str = str(value).replace("'", '"')  # 转换为 JSON 数组格式
+                    data_str = data_str.replace(placeholder, value_str)
+                else:
+                    data_str = data_str.replace(placeholder, str(value))
+
+        # 替换函数调用 ${func()}
+        regexp = "\\$\\{(\\w+)\\((.*?)\\)\\}"
+        matches = re.findall(regexp, data_str)
+
+        for match in matches:
+            func_name = match[0]
+            func_args = match[1]
+
+            # 调用对应的方法获取值
+            if func_args == "":
+                new_val = getattr(DataProcee(), func_name)()
+            else:
+                args_list = [arg.strip() for arg in func_args.split(',')]
+                new_val = getattr(DataProcee(), func_name)(*args_list)
+
+            # 类型处理
+            if isinstance(new_val, int):
+                new_val = f"'{str(new_val)}'"
+            elif not isinstance(new_val, str):
+                new_val = str(new_val)
+            elif new_val.isdigit():
+                new_val = f"'{new_val}'"
+
+            old_val = "${" + func_name + "(" + func_args + ")}"
+            data_str = data_str.replace(old_val, new_val)
+
+        return yaml.safe_load(data_str)

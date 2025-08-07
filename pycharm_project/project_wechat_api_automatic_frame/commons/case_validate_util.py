@@ -15,7 +15,7 @@ class CaseInfo:
     title: str
     request: dict
     validate: dict
-
+    data_source: dict = None
     extract: dict = None
 
 

@@ -1,0 +1,21 @@
+- feature: 成员管理-数据驱动
+  story: 批量创建成员
+  title: 批量创建成员测试
+  data_source:
+    file: testdata/members.csv  # 相对当前YAML文件的路径
+    format: csv
+  request:
+    method: POST
+    url: "https://qyapi.weixin.qq.com/cgi-bin/user/create"
+    params:
+      access_token: "${read_yaml(access_token)}"
+    json:
+      userid: "${data.userid}"
+      name: "${data.name}"
+      mobile: "${data.mobile}"
+      department: "${data.department}"  # 注意: CSV中的department应该是字符串格式的列表
+      email: "${data.email}"
+  extract:
+    errcode: [json, '$.errcode',0]
+    errmsg: [json, '$.errmsg',0]
+  validate: null

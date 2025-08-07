@@ -1,0 +1,4 @@
+userid,name,mobile,department,email
+user001,张三,13800000001,"[1]",zhangsan@example.com
+user002,李四,13800000002,"[1]",lisi@example.com
+user003,王五,13800000003,"[1]",wangwu@example.com

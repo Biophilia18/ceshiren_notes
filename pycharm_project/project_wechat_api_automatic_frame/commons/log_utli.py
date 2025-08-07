@@ -68,9 +68,3 @@ if not logger.handlers:
     # 添加处理器到logger
     logger.addHandler(file_handler)
 
-    # 记录初始化信息（仅当第一次初始化时记录）
-    logger.info("=" * 50)
-    logger.info("日志系统已初始化")
-    logger.info("日志文件: %s", os.path.abspath(log_file))
-    logger.info("文件轮转: 最大10MB, 保留7个备份")
-    logger.info("=" * 50)
